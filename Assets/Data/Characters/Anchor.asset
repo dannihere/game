@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbe4a04c5b703e647ab784dc519afd09, type: 3}
+  m_Name: Anchor
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterDef
+  displayName: "\u6C89\u5203"
+  blurb: "\u6218\u58EB\u3002\u6280\u80FD\u6A2A\u65A9\uFF0C\u5927\u62DB\u88C2\u9635\u3002"
+  maxHp: 5
+  move: 1
+  attack: 1
+  dodge: 1
+  role: 0
+  startingWeapon: {fileID: 11400000, guid: 8d6ba4e98bce03a44a8b335625e2b361, type: 2}

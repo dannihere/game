@@ -1,0 +1,35 @@
+﻿%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b765d85d11bc08f4dbac17aff46344d7, type: 3}
+  m_Name: Spread
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponDef
+  displayName: "\u6563\u5F39"
+  description: "\u4E09\u53D1\u5F20\u5F00\u7684\u5F39\u3002"
+  tag: 2
+  kind: 1
+  damage: 1
+  cooldown: 0.52
+  range: 6.2
+  radius: 0.2
+  arcDegrees: 0
+  shotSpeed: 9
+  explosionRadius: 0
+  shotCount: 3
+  spreadDegrees: 32
+  pierce: 0
+  orbitCount: 1
+  knock: 1
+  linger: 0
+  rush: 0
+  push: 0
+  price: 34
+  family: 1

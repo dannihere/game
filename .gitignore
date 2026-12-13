@@ -1,0 +1,53 @@
+# Unity 生成目录（不进仓库）
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Unity 自动生成的项目文件
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+.idea/
+.vscode/
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 构建产物
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+
+# Unity 崩溃报告
+sysinfo.txt
+
+# 本地临时脚本与截图（保留可复用的内容手册）
+/Temp/
+/Temp.meta
+
+# 资源导入缓存
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta

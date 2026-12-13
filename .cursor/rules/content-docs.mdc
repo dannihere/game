@@ -1,0 +1,18 @@
+---
+description: 改武器、道具、敌人、房间或手感时，同步 Docs/内容
+globs: Assets/Data/**/*.asset,Assets/Scripts/**/*.cs,Docs/内容/**/*.md
+alwaysApply: false
+---
+
+# 内容手册要跟着改
+
+`Docs/内容/` 是给人对着看的手册。改了玩法数据或效果，同一轮更新对应的那一篇，数字和说明都要和资源、脚本一致。
+
+- 武器 `Assets/Data/Weapons` → `Docs/内容/武器.md`
+- 道具 `Assets/Data/Items`、`ItemEffect` → `Docs/内容/道具.md`
+- 标签和叠层效果 → `Docs/内容/标签.md`
+- 角色、火种、解锁价 → `Docs/内容/角色与局外.md`
+- 敌人、房间编排 → `Docs/内容/敌人与房间.md`
+- 顿帧、刀光、火焰、音效 → `Docs/内容/手感与特效.md`
+
+`ItemEffect` 和 `WeaponKind` 只许在枚举末尾追加。插进中间或调换顺序会让已有资源对错效果。

@@ -1,0 +1,35 @@
+﻿%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b765d85d11bc08f4dbac17aff46344d7, type: 3}
+  m_Name: Pierce
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponDef
+  displayName: "\u7A7F\u68AD"
+  description: "\u4E00\u5251\u7A7F\u8FC7\u4E00\u6392\u654C\u4EBA\u3002"
+  tag: 1
+  kind: 1
+  damage: 2
+  cooldown: 0.58
+  range: 8.5
+  radius: 0.2
+  arcDegrees: 0
+  shotSpeed: 13
+  explosionRadius: 0
+  shotCount: 1
+  spreadDegrees: 0
+  pierce: 1
+  orbitCount: 1
+  knock: 1
+  linger: 0
+  rush: 0
+  push: 0
+  price: 38
+  family: 0

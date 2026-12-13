@@ -1,0 +1,35 @@
+﻿%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b765d85d11bc08f4dbac17aff46344d7, type: 3}
+  m_Name: Zone
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponDef
+  displayName: "\u5730\u706B"
+  description: "\u5728\u811A\u4E0B\u70B8\u5F00\uFF0C\u8FD8\u4F1A\u518D\u70E7\u3002"
+  tag: 2
+  kind: 5
+  damage: 2
+  cooldown: 0.95
+  range: 6.5
+  radius: 1.35
+  arcDegrees: 0
+  shotSpeed: 0
+  explosionRadius: 1.35
+  shotCount: 1
+  spreadDegrees: 0
+  pierce: 0
+  orbitCount: 1
+  knock: 1
+  linger: 1
+  rush: 0
+  push: 0
+  price: 36
+  family: 2
